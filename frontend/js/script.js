@@ -1,0 +1,1 @@
+console.log("ERGON đang hoạt động 🚀");
