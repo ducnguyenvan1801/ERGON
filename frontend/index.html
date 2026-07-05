@@ -1,8 +1,340 @@
-<button class="primary">
-Đăng ký
-</button>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ergon - Nền tảng kết nối niềm tin trong xây dựng</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1a1a2e;
+      background: #fafafa;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-<button class="secondary">
-Tìm hiểu thêm
-</button>
-<link rel="stylesheet" href="css/style.css">
+    /* NAV */
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .logo span { color: #2563eb; }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      font-weight: 500;
+      font-size: 15px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #4b5563;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: #2563eb; }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 100px 24px 80px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #fff;
+    }
+    .hero h1 {
+      font-size: 52px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .hero h1 span { color: #60a5fa; }
+    .hero .sub {
+      font-size: 20px;
+      color: #94a3b8;
+      margin-bottom: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 14px 36px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: #2563eb;
+      color: #fff;
+    }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-outline {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+    /* SECTIONS */
+    section { padding: 80px 24px; }
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .section-desc {
+      text-align: center;
+      color: #6b7280;
+      max-width: 600px;
+      margin: 0 auto 56px;
+      font-size: 18px;
+    }
+
+    /* WHAT WE DO */
+    .steps {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .step {
+      text-align: center;
+      flex: 1;
+      min-width: 160px;
+    }
+    .step .icon {
+      font-size: 40px;
+      margin-bottom: 12px;
+    }
+    .step h3 { font-size: 18px; margin-bottom: 6px; }
+    .step p { color: #6b7280; font-size: 14px; }
+    .step-arrow { font-size: 28px; color: #2563eb; align-self: center; }
+
+    /* WHY ERGON */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+    .feature {
+      background: #fff;
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      border: 1px solid #e5e7eb;
+      text-align: center;
+    }
+    .feature .icon { font-size: 36px; margin-bottom: 12px; }
+    .feature h3 { font-size: 16px; margin-bottom: 6px; }
+    .feature p { color: #6b7280; font-size: 14px; }
+
+    /* AUDIENCE */
+    .audiences {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+    }
+    .audience {
+      background: #fff;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      text-align: center;
+    }
+    .audience .icon { font-size: 32px; margin-bottom: 8px; }
+    .audience h3 { font-size: 15px; }
+
+    /* MISSION */
+    .mission {
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+      padding: 80px 24px;
+    }
+    .mission blockquote {
+      font-size: 28px;
+      font-weight: 700;
+      max-width: 600px;
+      margin: 0 auto 16px;
+      line-height: 1.3;
+    }
+    .mission cite {
+      font-style: normal;
+      color: #94a3b8;
+      font-size: 16px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 14px;
+    }
+    footer span { color: #60a5fa; }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 32px; }
+      .nav-links { display: none; }
+      .steps .step-arrow { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <div class="logo">ER<span>GON</span></div>
+      <ul class="nav-links">
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="#">Dịch vụ</a></li>
+        <li><a href="#">Đội ngũ</a></li>
+        <li><a href="#">Đăng việc</a></li>
+        <li><a href="#">Đăng ký thợ</a></li>
+        <li><a href="#">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>Một nơi kết nối<br><span>Con người · Công việc · Niềm tin</span></h1>
+      <p class="sub">Nền tảng xây dựng niềm tin giữa chủ nhà, tổ đội thi công và nhà cung cấp — minh bạch, xác thực, đúng chuẩn.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn btn-primary">Đăng việc</a>
+        <a href="#" class="btn btn-outline">Tham gia Ergon</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Chúng tôi làm gì</h2>
+      <p class="section-desc">Kết nối toàn bộ hệ sinh thái thi công xây dựng trên một nền tảng duy nhất.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="icon">🏠</div>
+          <h3>Kết nối chủ nhà</h3>
+          <p>Chủ nhà gặp đúng người thợ, đúng giá, đúng tiến độ.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="icon">👷</div>
+          <h3>Kết nối tổ đội</h3>
+          <p>Tổ đội có việc ổn định, hồ sơ năng lực được ghi nhận.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="icon">🏪</div>
+          <h3>Kết nối nhà cung cấp</h3>
+          <p>Vật tư, thiết bị, vận chuyển — tất cả trên một nền tảng.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="icon">📊</div>
+          <h3>Quản lý tiến độ & hồ sơ</h3>
+          <p>Công việc được theo dõi, lưu trữ và đánh giá minh bạch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY ERGON -->
+  <section style="background:#f3f4f6;">
+    <div class="container">
+      <h2 class="section-title">Tại sao Ergon?</h2>
+      <p class="section-desc">Verified · Trusted · Standardized — Ba trụ cột xây dựng niềm tin.</p>
+      <div class="features">
+        <div class="feature">
+          <div class="icon">✅</div>
+          <h3>Hồ sơ xác thực</h3>
+          <p>Danh tính, chứng chỉ, năng lực được kiểm chứng.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">⭐</div>
+          <h3>Đánh giá minh bạch</h3>
+          <p>Điểm uy tín từ khách hàng thật, công trình thật.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">💰</div>
+          <h3>Báo giá trực tiếp</h3>
+          <p>So sánh báo giá, chọn người phù hợp nhất.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">📈</div>
+          <h3>Theo dõi tiến độ</h3>
+          <p>Biết công trình đang ở đâu, khi nào hoàn thành.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🛡️</div>
+          <h3>Bảo vệ cả hai bên</h3>
+          <p>Hợp đồng điện tử, bảo hành, khiếu nại có quy trình.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIENCE -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Đối tượng</h2>
+      <p class="section-desc">Ergon dành cho tất cả thành phần trong hệ sinh thái xây dựng.</p>
+      <div class="audiences">
+        <div class="audience"><div class="icon">🏠</div><h3>Chủ nhà</h3></div>
+        <div class="audience"><div class="icon">🏢</div><h3>Doanh nghiệp</h3></div>
+        <div class="audience"><div class="icon">👷</div><h3>Tổ đội</h3></div>
+        <div class="audience"><div class="icon">🛠️</div><h3>Người thợ</h3></div>
+        <div class="audience"><div class="icon">🏪</div><h3>Nhà cung cấp</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="mission">
+    <div class="container">
+      <blockquote>"Lao động chân chính xứng đáng được tôn trọng."</blockquote>
+      <p style="color:#94a3b8; font-size:16px; max-width:500px; margin:0 auto;">
+        Ergon tồn tại để biến niềm tin trong ngành thi công và xây dựng<br>
+        thành một tài sản có thể được xây dựng, kiểm chứng và tích lũy theo thời gian.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p style="font-size:20px; font-weight:800; margin-bottom:8px;">ER<span>GON</span></p>
+      <p>Verified · Trusted · Standardized</p>
+      <p style="margin-top:12px;">© 2026 Ergon. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
