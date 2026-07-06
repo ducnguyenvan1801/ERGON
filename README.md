@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ergon Platform
 
 > Kết nối niềm tin trong xây dựng — Verified · Trusted · Standardized
@@ -39,3 +40,6 @@ npm start
 
 Mở file `frontend/web/index.html` trong trình duyệt.
 Hoặc dùng Live Server trên VS Code.
+=======
+# ERGON
+>>>>>>> fac5dd9742348282c239508e4d4fd876efe4fe38
