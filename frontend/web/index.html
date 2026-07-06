@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ergon - Kết nối niềm tin trong xây dựng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="#2563eb"/>
+          <path d="M8 22V12L16 7L24 12V22L16 27L8 22Z" fill="white" opacity="0.9"/>
+          <path d="M13 17L15 19L19 14" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">ER<span>GON</span></span>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Trang chủ</a></li>
+        <li><a href="#features">Tính năng</a></li>
+        <li><a href="#workers">Thợ</a></li>
+        <li><a href="#customers">Khách hàng</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#register" class="btn btn-sm btn-outline-nav">Đăng ký</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="hero-badge">Nền tảng kết nối uy tín</span>
+        <h1>Kết nối niềm tin <span class="gradient-text">trong xây dựng</span></h1>
+        <p>Nền tảng xác thực năng lực thi công & sửa chữa. Minh bạch từ báo giá đến nghiệm thu. Có <strong>Trust Score</strong> — điểm uy tích tích lũy theo từng công trình.</p>
+        <div class="hero-btns">
+          <a href="#register" class="btn btn-primary btn-lg">
+            Bắt đầu ngay
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#features" class="btn btn-outline btn-lg">Khám phá thêm</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-number">0</span><span class="stat-label">Thợ đã xác thực</span></div>
+          <div class="stat"><span class="stat-number">0</span><span class="stat-label">Công trình</span></div>
+          <div class="stat"><span class="stat-number">0</span><span class="stat-label">Trust Score</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card floating">
+          <div class="hero-card-header">
+            <div class="hero-avatar"><span>👷</span></div>
+            <div>
+              <strong>Nguyễn Văn A</strong>
+              <span class="badge badge-gold">Ergon Trusted</span>
+            </div>
+          </div>
+          <div class="hero-card-stats">
+            <div><span>47</span> Công trình</div>
+            <div><span>4.9</span> ⭐ Đánh giá</div>
+            <div><span>96</span> Trust Score</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="trusted-by">
+    <div class="container">
+      <p>Được xây dựng dựa trên triết lý</p>
+      <div class="trust-logos">
+        <span>✓ Verified</span>
+        <span>★ Trusted</span>
+        <span>◆ Standardized</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tính năng</span>
+        <h2 class="section-title">Tại sao chọn <span class="gradient-text">Ergon</span>?</h2>
+        <p class="section-desc">Verified · Trusted · Standardized — Ba trụ cột xây dựng niềm tin trong ngành thi công và xây dựng.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🪪</div>
+          <h3>Hồ sơ xác thực</h3>
+          <p>Danh tính, chứng chỉ, năng lực được kiểm chứng. Không thợ ảo, không hồ sơ giả.</p>
+        </div>
+        <div class="feature-card featured">
+          <div class="feature-icon">⭐</div>
+          <h3>Trust Score</h3>
+          <p>Điểm uy tín tích lũy theo từng công trình. Đánh giá thật từ khách hàng thật.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>Báo giá minh bạch</h3>
+          <p>So sánh báo giá từ nhiều thợ. Chọn người phù hợp nhất với ngân sách của bạn.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📄</div>
+          <h3>Hợp đồng số</h3>
+          <p>Hợp đồng điện tử, biên bản nghiệm thu. Bảo vệ quyền lợi cả hai bên.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📈</div>
+          <h3>CV Sống cho Thợ</h3>
+          <p>Mỗi công trình hoàn thành là một dòng trong portfolio. Tích lũy uy tín suốt sự nghiệp.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>AI hỗ trợ</h3>
+          <p>AI gợi ý thợ phù hợp, hỗ trợ soạn báo giá và hợp đồng thông minh.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR WORKERS -->
+  <section id="workers" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Dành cho Thợ</span>
+        <h2 class="section-title">Xây dựng sự nghiệp cùng <span class="gradient-text">Ergon</span></h2>
+        <p class="section-desc">Không chỉ tìm việc — bạn đang xây dựng tài sản uy tín cho cả sự nghiệp.</p>
+      </div>
+      <div class="dual-grid">
+        <div class="benefit-list">
+          <div class="benefit">
+            <span class="benefit-icon">📍</span>
+            <div>
+              <h4>Việc gần nhà</h4>
+              <p>Nhận thông báo công việc phù hợp với vị trí và tay nghề của bạn.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">📊</span>
+            <div>
+              <h4>Trust Score tăng dần</h4>
+              <p>Mỗi công trình hoàn thành làm tăng Trust Score — giúp bạn dễ trúng thầu hơn.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">🛡️</span>
+            <div>
+              <h4>Không sợ bùng tiền</h4>
+              <p>Hợp đồng số, quy trình minh bạch, bảo vệ quyền lợi người thợ.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon">📱</span>
+            <div>
+              <h4>Hồ sơ năng lực số</h4>
+              <p>Portfolio công trình, đánh giá, chứng chỉ — tất cả trên một nền tảng.</p>
+            </div>
+          </div>
+        </div>
+        <div class="visual-card">
+          <div class="mock-card">
+            <div class="mock-header">
+              <strong>Portfolio của bạn</strong>
+              <span class="mock-score">Trust Score: 96</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-item">
+                <span>✅</span>
+                <div>
+                  <strong>Sửa ống nước</strong>
+                  <p>An Khánh, Hà Nội · Tháng 6/2026</p>
+                </div>
+                <span class="mock-rating">5.0 ⭐</span>
+              </div>
+              <div class="mock-item">
+                <span>✅</span>
+                <div>
+                  <strong>Lắp điều hòa</strong>
+                  <p>Thủ Đức, HCM · Tháng 5/2026</p>
+                </div>
+                <span class="mock-rating">4.9 ⭐</span>
+              </div>
+              <div class="mock-item">
+                <span>✅</span>
+                <div>
+                  <strong>Thi công thạch cao</strong>
+                  <p>Cầu Giấy · Tháng 4/2026</p>
+                </div>
+                <span class="mock-rating">5.0 ⭐</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR CUSTOMERS -->
+  <section id="customers" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Dành cho Khách hàng</span>
+        <h2 class="section-title">Tìm đúng thợ trong <span class="gradient-text">1 phút</span></h2>
+        <p class="section-desc">Không lo thợ ảo, không lo báo giá treo. Ergon giúp bạn tìm người đáng tin cậy.</p>
+      </div>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h4>Đăng nhu cầu</h4>
+          <p>Mô tả công việc, chụp ảnh hiện trạng, chọn hạng mục.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h4>Nhận báo giá</h4>
+          <p>Thợ phù hợp gửi báo giá kèm hồ sơ năng lực và Trust Score.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h4>Chọn thợ</h4>
+          <p>So sánh, chọn người phù hợp — đã được xác thực danh tính.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h4>Hoàn thành & đánh giá</h4>
+          <p>Nghiệm thu, thanh toán, đánh giá — Trust Score được cập nhật.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI SECTION -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Công nghệ</span>
+        <h2 class="section-title">AI thông minh trong <span class="gradient-text">từng bước</span></h2>
+        <p class="section-desc">Áp dụng trí tuệ nhân tạo giúp kết nối chính xác, nhanh chóng và tin cậy hơn.</p>
+      </div>
+      <div class="ai-grid">
+        <div class="ai-card">
+          <div class="ai-icon">🧠</div>
+          <h3>Trợ lý AI</h3>
+          <p>Giúp khách hàng mô tả đúng vấn đề, từ đó gợi ý thợ phù hợp nhất.</p>
+        </div>
+        <div class="ai-card">
+          <div class="ai-icon">📋</div>
+          <h3>AI soạn báo giá</h3>
+          <p>Hỗ trợ thợ tạo báo giá chuyên nghiệp chỉ trong vài giây.</p>
+        </div>
+        <div class="ai-card">
+          <div class="ai-icon">🎯</div>
+          <h3>AI gợi ý việc</h3>
+          <p>Gợi ý công việc phù hợp với tay nghề, vị trí và lịch sử của thợ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST SCORE EXPLAINER -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Uy tín</span>
+        <h2 class="section-title">Hệ thống <span class="gradient-text">Trust Score</span></h2>
+        <p class="section-desc">Uy tín là tài sản — và Ergon giúp bạn xây dựng nó.</p>
+      </div>
+      <div class="tiers">
+        <div class="tier">
+          <div class="tier-badge">🥉</div>
+          <h4>Ergon Verified</h4>
+          <p>Đã xác minh danh tính. CCCD/ định danh hợp lệ.</p>
+        </div>
+        <div class="tier">
+          <div class="tier-badge">🥈</div>
+          <h4>Ergon Trusted</h4>
+          <p>Có lịch sử làm việc tốt. Trust Score &gt; 70.</p>
+        </div>
+        <div class="tier">
+          <div class="tier-badge">🥇</div>
+          <h4>Ergon Standard</h4>
+          <p>Đạt bộ tiêu chuẩn chất lượng Ergon. Trust Score &gt; 85.</p>
+        </div>
+        <div class="tier premium">
+          <div class="tier-badge">🏆</div>
+          <h4>Ergon Certified</h4>
+          <p>Được Ergon chứng nhận. Trust Score &gt; 95. Uy tín cao nhất.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="mission">
+    <div class="container">
+      <blockquote>
+        "Lao động chân chính xứng đáng được tôn trọng."
+      </blockquote>
+      <p>Ergon tồn tại để biến niềm tin trong ngành thi công và xây dựng thành một tài sản có thể được xây dựng, kiểm chứng và tích lũy theo thời gian.</p>
+    </div>
+  </section>
+
+  <!-- REGISTER / CONTACT -->
+  <section id="register" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Bắt đầu</span>
+        <h2 class="section-title">Tham gia <span class="gradient-text">Ergon</span></h2>
+        <p class="section-desc">Bạn là thợ, chủ nhà hay doanh nghiệp? Để lại thông tin, chúng tôi sẽ hướng dẫn bạn.</p>
+      </div>
+      <div class="register-grid">
+        <div class="register-card">
+          <div class="register-icon">👷</div>
+          <h3>Tôi là Thợ</h3>
+          <p>Đăng ký để nhận việc, xây dựng hồ sơ năng lực và Trust Score.</p>
+          <form id="registerFormWorker" class="register-form">
+            <input type="text" placeholder="Họ và tên" required />
+            <input type="tel" placeholder="Số điện thoại" required />
+            <select required>
+              <option value="">Chọn ngành nghề</option>
+              <option>Điện</option>
+              <option>Nước</option>
+              <option>Điều hòa</option>
+              <option>Sơn</option>
+              <option>Nội thất</option>
+              <option>Thạch cao</option>
+              <option>Khác</option>
+            </select>
+            <button type="submit" class="btn btn-primary btn-full">Đăng ký làm thợ</button>
+          </form>
+        </div>
+        <div class="register-card">
+          <div class="register-icon">🏠</div>
+          <h3>Tôi là Khách hàng</h3>
+          <p>Đăng ký để tìm thợ uy tín, nhận báo giá và theo dõi công trình.</p>
+          <form id="registerFormCustomer" class="register-form">
+            <input type="text" placeholder="Họ và tên" required />
+            <input type="tel" placeholder="Số điện thoại" required />
+            <input type="text" placeholder="Địa chỉ" />
+            <button type="submit" class="btn btn-primary btn-full">Đăng ký làm khách hàng</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Liên hệ</span>
+        <h2 class="section-title">Hợp tác cùng <span class="gradient-text">Ergon</span></h2>
+        <p class="section-desc">Bạn muốn hợp tác, góp ý hoặc cần hỗ trợ? Gửi tin nhắn cho chúng tôi.</p>
+      </div>
+      <div class="contact-wrapper">
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <input type="text" placeholder="Họ và tên" required />
+            <input type="email" placeholder="Email" required />
+          </div>
+          <div class="form-row">
+            <input type="tel" placeholder="Số điện thoại" />
+            <select>
+              <option value="">Chủ đề</option>
+              <option>Hợp tác</option>
+              <option>Góp ý</option>
+              <option>Báo lỗi</option>
+              <option>Khác</option>
+            </select>
+          </div>
+          <textarea rows="4" placeholder="Nội dung" required></textarea>
+          <button type="submit" class="btn btn-primary btn-full">Gửi liên hệ</button>
+        </form>
+        <div id="formSuccess" class="form-success" style="display:none;">
+          <div class="success-icon">✅</div>
+          <h3>Cảm ơn bạn!</h3>
+          <p>Chúng tôi sẽ liên hệ sớm nhất.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom:12px;">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="#2563eb"/>
+              <path d="M8 22V12L16 7L24 12V22L16 27L8 22Z" fill="white" opacity="0.9"/>
+              <path d="M13 17L15 19L19 14" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text" style="font-size:18px;">ER<span>GON</span></span>
+          </div>
+          <p class="footer-tagline">Verified · Trusted · Standardized</p>
+          <p class="footer-desc">Nền tảng kết nối niềm tin giữa người lao động, doanh nghiệp và khách hàng.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Dịch vụ</h4>
+          <a href="#">Sửa chữa nhà</a>
+          <a href="#">Thi công xây dựng</a>
+          <a href="#">Nội thất</a>
+          <a href="#">Điện lạnh</a>
+        </div>
+        <div class="footer-col">
+          <h4>Đối tác</h4>
+          <a href="#">Nhà thầu</a>
+          <a href="#">Đội thợ</a>
+          <a href="#">Nhà cung cấp</a>
+          <a href="#">Hợp tác</a>
+        </div>
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <a href="#">Câu hỏi thường gặp</a>
+          <a href="#">Điều khoản</a>
+          <a href="#">Chính sách bảo mật</a>
+          <a href="#">Liên hệ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ergon. All rights reserved.</p>
+        <p class="footer-sub">Công ty TNHH Công nghệ Ergon</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
