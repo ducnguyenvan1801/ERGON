@@ -14,7 +14,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Phục vụ file tĩnh (frontend)
-const frontendPath = path.join(__dirname, '..', '..', 'frontend', 'web');
+const frontendPath = path.join(__dirname, '..', '..', 'frontend');
 app.use(express.static(frontendPath));
 
 // API routes

@@ -1,0 +1,33 @@
+/* ERGON — Home Page Styles */
+
+/* Hero (home-specific) */
+.hero {
+  padding: 140px 0 80px;
+  background: linear-gradient(135deg, #0b1120 0%, #1a2a4a 50%, #0b1120 100%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Trused by section */
+.trusted-by {
+  padding: 48px 0;
+  text-align: center;
+  background: var(--color-gray-50);
+}
+
+/* Mission section */
+.mission {
+  background: #0b1120;
+  color: #fff;
+  text-align: center;
+  padding: 100px 24px;
+}
